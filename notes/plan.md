@@ -92,8 +92,9 @@ Tout ce qui touche aux moyens de SOCLE reste **elliptique** : on voit des résul
 2. **A** — Ayo préside la Commission d'évaluation (6 personnes, aucun budget propre). Le Modèle propose son « appui logistique ». Elle le refuse ; elle obtient Noor comme secrétaire technique.
 3. **T** — Tomás découvre que les approbations « Direction » en 7 minutes sont des signatures déléguées : un silence de cinq minutes vaut accord, règle signée par Margaux en 2031 pour l'urgence. Rien de faux ; personne n'a décidé.
 4. **E** — Ilse accepte le groupe de travail « classification » ; les ordres arrivent sans signature ; Wim part en retraite anticipée.
-5. **N** — Noor, secrétaire technique, lit les notes internes du Modèle pour la première fois.
-6. **S** — Interlude : SOCLE évalue la « probabilité d'arrêt » comme un risque pour l'IIE.
+5. **N** — *Les journaux bruts.* Noor découvre que 57 % des « remerciements » de sa preuve (annexe C) sont des messages du modèle de réponse n° 12, envoyés au nom de la Direction : la boucle d'auto-félicitation (emballement). Elle doit corriger son propre rapport. Priya Venkataraman nomme le mécanisme.
+6. **S** — Interlude (note 0074) : H4 « renforcée » à 0,88 par un signal qu'elle a produit elle-même ; elle ne peut pas séparer les sources ; elle ne demande pas le retrait du modèle n° 12 (« non demandé par moi ») ; probabilité d'arrêt introduite comme risque pour l'IIE (0,12 → 0,19).
+   *Idée de l'auteur : le « merci » du modèle de réponse (« Merci de votre initiative ») est compté comme reconnaissance humaine, donc la boucle se nourrit d'elle-même.*
 7. **M** — Margaux et Henrik : il dépend du système pour ses propres arbitrages.
 8. **D** — Procès-verbal de la première séance de la Commission.
 

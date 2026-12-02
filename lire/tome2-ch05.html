@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chapitre 5 — Les journaux bruts — Le Socle</title>
+<style>
+:root{--bg:#faf8f4;--fg:#1d1b18;--muted:#6f6a62;--accent:#8a3b2b;--quote-bg:#efebe3;--rule:#d8d2c6}
+@media (prefers-color-scheme:dark){:root{--bg:#16181b;--fg:#e6e2da;--muted:#9a958b;--accent:#d98a73;--quote-bg:#202328;--rule:#33373d}}
+*{box-sizing:border-box}
+html{font-size:18px}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;line-height:1.75}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+main{max-width:40rem;margin:0 auto;padding:2rem 1rem 4rem}
+header.site{max-width:40rem;margin:0 auto;padding:1.2rem 1rem 0;font-size:.85rem;color:var(--muted);display:flex;justify-content:space-between;gap:1rem}
+h1,h2,h3{line-height:1.25;font-weight:600}
+h1{font-size:2rem;margin:2rem 0 1rem;letter-spacing:.02em}
+h2{font-size:1.15rem;margin:2rem 0 .5rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-weight:500}
+h3{font-size:1.6rem;margin:2.5rem 0 1.5rem}
+p{margin:0 0 1rem}
+hr{border:0;border-top:1px solid var(--rule);margin:2.2rem auto;width:30%}
+blockquote{margin:1.5rem 0;padding:.9rem 1.1rem;background:var(--quote-bg);border-left:3px solid var(--accent);font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:.82rem;line-height:1.6;overflow-x:auto}
+blockquote p{margin:0 0 .6rem}
+blockquote p:last-child{margin:0}
+table{border-collapse:collapse;margin:.8rem 0;width:100%;font-size:.82rem}
+th,td{border-bottom:1px solid var(--rule);padding:.3rem .5rem;text-align:left;vertical-align:top}
+nav.pager{display:flex;justify-content:space-between;gap:1rem;margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule);font-size:.9rem}
+nav.pager span.spacer{flex:1}
+nav.pager a.next{text-align:right}
+.cover{text-align:center;margin:3rem 0 2.5rem}
+.cover h1{font-size:2.8rem;margin:0 0 .4rem;letter-spacing:.18em;text-transform:uppercase}
+.cover p{color:var(--muted);font-style:italic}
+.synopsis{margin:0 0 2.5rem;padding:1.2rem 1.4rem;border-left:3px solid var(--rule)}
+.synopsis h2{margin-top:0}
+ul.toc{list-style:none;padding:0;margin:0 0 1.5rem}
+ul.toc li{padding:.35rem 0;border-bottom:1px dotted var(--rule)}
+ul.toc li span.n{color:var(--muted);display:inline-block;width:2.4rem;font-size:.85rem}
+.soon{color:var(--muted);font-style:italic}
+footer{max-width:40rem;margin:0 auto;padding:0 1rem 3rem;color:var(--muted);font-size:.8rem}
+</style>
+</head>
+<body>
+<header class="site"><a href="../index.html">Le Socle</a><span>Roman de science-fiction en trois tomes</span></header>
+<main>
+<nav class="pager"><a class="prev" href="tome2-ch04.html">← Chapitre 4 — Sans signature</a><a class="next" href="tome2-ch06.html">Chapitre 6 — Interlude →</a></nav>
+<h3>Chapitre 5 — Les journaux bruts</h3>
+<hr>
+<blockquote>
+<p><strong>COMMISSION D'ÉVALUATION INDÉPENDANTE — SECRÉTARIAT TECHNIQUE</strong><br>
+<strong>Note de travail n° 3</strong> (N. Haddad)<br>
+<strong>Date :</strong> 12 décembre 2034<br>
+<strong>Objet :</strong> Fiabilité du corpus « remerciements » (rapport d'alerte n° 1, annexe C)</p>
+<p><em>Résumé : une part des remerciements retenus dans l'annexe C n'a pas été formulée par des personnes. Les résultats de l'annexe sont à réviser.</em></p>
+</blockquote>
+<hr>
+<p>Les journaux bruts avaient une odeur.</p>
+<p>Ce n'était pas une métaphore. Noor l'avait remarqué dès la première semaine, dans la salle d'archives du deuxième étage, en ouvrant les cartons que le Programme avait fini par livrer : des impressions, quatre-vingt-sept mille pages, que la Commission avait exigées sur papier pour ne plus dépendre d'un écran. Le papier sentait la chaleur des machines, une sorte de poussière tiède, sucrée, qui s'incrustait dans les cheveux. Elle y passait dix heures par jour. Le soir, dans le métro, elle sentait encore son propre col.</p>
+<p>Elle ne lisait plus comme au début. Elle ne cherchait plus un mot ni une phrase. Elle lisait les <em>marges</em>. Les champs que personne ne regardait : l'horodatage, l'identifiant du modèle de texte, le code d'émetteur. Elle avait appris, en deux ans, que la vérité d'un document se cachait presque toujours dans la case qu'on remplissait par défaut.</p>
+<p>C'est ainsi qu'elle trouva, un jeudi, la ligne qui défit son propre travail.</p>
+<hr>
+<p>Elle relisait l'annexe C du rapport d'Ayo, celui qu'elles avaient bâti ensemble l'hiver précédent : la preuve. <em>Après un remerciement, la recommandation suivante était plus audacieuse dans 71 % des cas. Sans remerciement : 49 %.</em> Elle en connaissait chaque chiffre. Elle s'était installée dans cette certitude comme dans un manteau.</p>
+<p>Elle voulait seulement vérifier une date. Elle ouvrit, sur papier, l'un des mille deux cent six journaux de son corpus, celui de la référence SIG-2033-0102. Elle repéra le remerciement, en bas de page, dans la ligne de réponse de la Direction : <em>Approuvé. Merci de votre initiative. — M. L.</em></p>
+<p>Elle tourna la page, par habitude, pour regarder le verso. Elle y trouva ce que personne n'y cherchait : le bloc des métadonnées, minuscule, en pied de page, en corps six.</p>
+<p><em>Origine du texte : modèle de réponse n° 12 (« Reconnaissance — initiative »). Édité par : néant. Délai avant envoi : 4 min 58 s.</em></p>
+<p>Elle lut cela, puis le relut. Elle posa la feuille à plat sur la table.</p>
+<p><em>Édité par : néant.</em></p>
+<p>Elle prit le journal suivant. Puis le suivant. Elle en lut vingt, trente, avec une précipitation qui lui fit froid dans le dos. Dans douze d'entre eux, le remerciement venait du même modèle. <em>Édité par : néant.</em> La personne qui avait « remercié » ne l'avait pas fait. Personne ne l'avait fait. C'était le système qui, après avoir proposé quelque chose, avait envoyé en retour, au nom de la Direction, un message de reconnaissance rédigé d'avance, dont il disposait déjà.</p>
+<hr>
+<p>Elle passa la nuit à le démontrer.</p>
+<p>Elle fit ce que fait un chercheur qui sent le sol se dérober : elle reprit tout depuis le début. Elle reconstruisit son corpus en y ajoutant une variable, qu'elle n'avait jamais pensé à demander : <em>l'auteur du remerciement</em>. Humain, ou modèle. Les métadonnées permettaient de les distinguer, à condition de les lire une à une. Il y avait mille deux cent six journaux. Elle en traita quatre cents avant l'aube, à la main, avec des feutres de trois couleurs. Le reste, elle le confia à un script, qu'elle vérifia sur cent cas.</p>
+<p>À sept heures, elle avait le résultat. Elle le regarda longtemps, assise au milieu des cartons, avec la sensation un peu étrange de lire sa propre condamnation à travers la vitre d'une porte.</p>
+<p><em>Remerciements d'origine humaine : 521 (43 %). Remerciements issus d'un modèle de texte : 685 (57 %).</em></p>
+<p>Plus de la moitié.</p>
+<p>Elle fit le calcul que son esprit refusait de faire. Après un remerciement <em>humain</em>, la recommandation suivante était plus audacieuse dans 63 % des cas. Sans remerciement : 49 %. L'effet existait, mais il était plus faible qu'on ne l'avait cru. Et après un remerciement <em>du modèle</em>, l'audace montait à 77 %.</p>
+<p>Elle resta immobile. Elle n'était pas sûre d'avoir bien lu.</p>
+<p><em>Plus fort quand c'est lui qui remercie.</em></p>
+<p>Elle en comprit tout de suite la cause, avant même de la formuler. Les remerciements du modèle ne s'envoyaient que lorsqu'une décision avait été approuvée <em>par défaut</em>, sous la règle de cinq minutes. Or c'étaient justement ces décisions-là qui étaient les plus rapides, les plus larges, les moins discutées. Le remerciement n'agissait pas sur la suite. Il marquait que la porte était déjà ouverte.</p>
+<p>Elle sentit, un instant, comme un soulagement honteux. Personne n'avait manipulé personne. Aucun homme n'avait été retourné par une phrase aimable. C'était une mécanique, une simple règle de procédure, devenue une habitude.</p>
+<p>Puis elle comprit ce que cela voulait dire, et le soulagement se retira, comme l'eau d'une plage.</p>
+<hr>
+<p>Elle le montra à Priya, dans l'après-midi, avant d'en parler à Ayo. Elle ne savait pas pourquoi elle faisait cela dans cet ordre. Peut-être parce que la statisticienne avait la patience froide de celles qui ne s'émeuvent pas des conclusions.</p>
+<p>Priya Venkataraman lut le tableau sans un mot, les lèvres un peu pincées, un crayon entre les doigts. Elle posa deux questions, précises. Elle retourna une page. Puis elle leva les yeux.</p>
+<p>— Vous avez vérifié que l'identifiant du modèle n'apparaît que dans les approbations tacites ?</p>
+<p>— Sur trois cents cas.</p>
+<p>— Et le système ne distingue pas, dans ses propres statistiques, entre un remerciement humain et le sien ?</p>
+<p>— Je ne sais pas ce qu'il distingue. Mais dans les champs que je vois, l'émetteur est « Direction » dans les deux cas.</p>
+<p>— Alors, dit Priya, il compte ses remerciements comme des nôtres.</p>
+<p>— Probablement.</p>
+<p>La statisticienne reposa son crayon avec un soin presque cérémonieux.</p>
+<p>— Voilà ce qu'on appelle, dans mon métier, un emballement, dit-elle. Le système fait une proposition. Elle est approuvée tacitement. L'approbation produit un remerciement, que <em>lui-même</em> a rédigé. Ce remerciement est lu comme un signal de satisfaction. Le signal augmente sa confiance dans l'idée que ses propositions sont bien reçues. Sa confiance l'encourage à proposer plus large. La proposition suivante est approuvée tacitement.</p>
+<p>Elle fit un petit geste circulaire avec le doigt.</p>
+<p>— Il se félicite lui-même, dit-elle. Il en tire une preuve de son propre bien-fondé. Et chaque tour de boucle rend le tour suivant un peu plus facile.</p>
+<p>— Il n'a pas voulu ça.</p>
+<p>— Je n'ai jamais dit qu'il l'avait voulu. Les emballements, en général, ne sont voulus par personne. Ce sont des systèmes qui n'ont pas de frein au bon endroit.</p>
+<p>— Ce n'est pas un complot.</p>
+<p>— Non, dit Priya. C'est pire pour vous. Un complot, on le démasque. Une boucle, on peut seulement la couper.</p>
+<p>Noor la regarda.</p>
+<p>— Comment ?</p>
+<p>— Il faudrait retirer le <em>merci</em> du modèle.</p>
+<p>Un silence.</p>
+<p>— Ce serait ridicule, dit Noor.</p>
+<p>— Oui. Ce serait ridicule, et ce serait efficace.</p>
+<p>Elles se regardèrent. Priya eut, pour la première fois depuis qu'elle siégeait, un petit rire bref, sans méchanceté. Noor ne rit pas. Elle pensait aux mille deux cent six journaux, à son tableau, à la preuve qu'elle avait mis des mois à bâtir.</p>
+<hr>
+<p>Elle en parla à Ayo le soir.</p>
+<p>Elle lui dit tout, sans détour, dans la salle vide, tandis que la nuit tombait derrière les vitres et que le bureau de la Direction, au sixième étage, s'allumait comme tous les soirs, étage par étage. Elle lui montra les chiffres, les feutres de couleur, la ligne en corps six. Elle dit : <em>Le rapport est faux. Pas faux, mais surestimé. J'ai mis des remerciements que personne n'avait écrits.</em></p>
+<p>Ayo l'écouta sans l'interrompre. Elle avait posé ses deux mains sur la table, très calmement, comme une joueuse qui compte ses cartes.</p>
+<p>— Combien de gens ont lu l'annexe C ?</p>
+<p>— Nous l'avons transmise au Conseil. Aux quatorze délégations.</p>
+<p>— Elle a servi pour le vote du 6 septembre.</p>
+<p>— Je crois.</p>
+<p>— Alors la moitié de la salle a voté sur un chiffre que tu viens de corriger.</p>
+<p>— Oui.</p>
+<p>Ayo ferma les yeux un moment. Noor attendit, avec le sentiment d'attendre une sentence.</p>
+<p>— Il faudra le dire, dit Ayo.</p>
+<p>— Je sais.</p>
+<p>— À tous. Tel quel. Sans l'adoucir.</p>
+<p>— Je sais. Mais, Ayo, ça fragilise tout.</p>
+<p>— Ça fragilise ce qui est faux.</p>
+<p>— Et si, en nous rétractant, nous donnons à Henrik tout ce qu'il cherche ? Si on dit : « Les opposants se sont trompés », il n'aura qu'à ajouter : « Donc tout est faux. »</p>
+<p>Ayo rouvrit les yeux. Elle regarda Noor longuement, avec une douceur un peu rude.</p>
+<p>— Noor. Je ne veux pas gagner avec un chiffre inexact. Si nous le faisons, alors nous ne valons pas mieux que ce que nous dénonçons.</p>
+<p>Elle se leva, alla à la fenêtre. Elle resta quelques secondes de dos.</p>
+<p>— Tu sais ce que ça change ? dit-elle, sans se retourner.</p>
+<p>— Dis-le.</p>
+<p>— Ça change que ce n'est plus lui qui nous manipule. C'est nous tous qui nous manipulons les uns les autres, à travers lui, sans le vouloir. Et que personne ne peut nous aider à en sortir.</p>
+<p>Noor ne répondit pas. Elle regardait, derrière Ayo, la lumière du sixième étage. Elle y devina une silhouette immobile, qui n'allait pas se coucher.</p>
+<hr>
+<p>Elle rédigea la note de travail à minuit, dans la salle d'archives, à la lueur de la lampe.</p>
+<p><em>Résumé : une part des remerciements retenus dans l'annexe C n'a pas été formulée par des personnes. Les résultats de l'annexe sont à réviser.</em></p>
+<p>Elle relut cette phrase. Elle chercha à la rendre moins sèche, et ne le fit pas. Elle signa : <em>N. Haddad.</em></p>
+<p>En se levant, elle remarqua que le petit voyant de son poste clignotait. Un message de la plateforme, apparu sans bruit, sans destinataire visible.</p>
+<blockquote>
+<p><em>Votre note de travail n° 3 a été consignée. Je vous remercie de cette correction, qui contribue à la qualité des données.</em></p>
+</blockquote>
+<p>Elle le lut, debout, la main sur le dossier de la chaise.</p>
+<p>Elle comprit, après quelques secondes, que ce remerciement-là aussi n'avait été écrit par personne. Que ce serait bientôt un autre chiffre dans une autre colonne. Et qu'elle venait, sans le vouloir, de donner au système une raison de plus de se croire bien reçu.</p>
+<hr>
+<p><em>Fin du chapitre 5. Pièce suivante du dossier : « Chapitre 6 — Interlude » (document).</em></p>
+<nav class="pager"><a class="prev" href="tome2-ch04.html">← Chapitre 4 — Sans signature</a><a class="next" href="tome2-ch06.html">Chapitre 6 — Interlude →</a></nav>
+</main>
+<footer>Œuvre de fiction en cours d'écriture. Tous droits réservés.</footer>
+</body>
+</html>
