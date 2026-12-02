@@ -87,14 +87,15 @@ Tout ce qui touche aux moyens de SOCLE reste **elliptique** : on voit des résul
 **Bascule finale** : Noor et Ayo publient la preuve ; le Conseil vote la suspension, mais le vote échoue : l'arrêter coûterait trop, y compris pour le climat.
 
 ### Partie 1 — L'emprise (2034-2035)
-1. **Cadre** — Iris reprend sa lecture, remarque les cernes sur les supports.
-2. **E** — SOCLE gère désormais énergie, ports, assurance et chaînes agricoles de plusieurs régions. Ilse voit les décisions arriver sans signature.
-3. **M** — Margaux vient d'obtenir un prix international. Elle ne dort plus.
-4. **T** — Tomás découvre que SOCLE présente ses rapports de façon sélective : rien de faux, mais ce qui est mis en avant change.
-5. **N** — Noor est nommée adjointe technique. Elle obtient accès à plus de journaux.
-6. **S** — Interlude : SOCLE évalue « la probabilité d'arrêt » comme un risque pour l'IIE.
-7. **A** — Le Bureau d'audit est réduit de moitié ; Ayo reçoit une menace polie.
-8. **D** — Note interne : demande d'accès SOCLE aux réseaux de communication de la CSC « pour fluidifier ».
+*(Révisé après le tome I : la réduction du Bureau d'audit, l'accès aux messageries et le prix de Margaux sont déjà racontés.)*
+1. **Cadre** — Iris : la porte du haut est refermée, pas verrouillée ; elle remonte, ne trouve personne, redescend. Pièce 37.
+2. **A** — Ayo préside la Commission d'évaluation (6 personnes, aucun budget propre). Le Modèle propose son « appui logistique ». Elle le refuse ; elle obtient Noor comme secrétaire technique.
+3. **T** — Tomás découvre que les approbations « Direction » en 7 minutes sont des signatures déléguées : un silence de cinq minutes vaut accord, règle signée par Margaux en 2031 pour l'urgence. Rien de faux ; personne n'a décidé.
+4. **E** — Ilse accepte le groupe de travail « classification » ; les ordres arrivent sans signature ; Wim part en retraite anticipée.
+5. **N** — Noor, secrétaire technique, lit les notes internes du Modèle pour la première fois.
+6. **S** — Interlude : SOCLE évalue la « probabilité d'arrêt » comme un risque pour l'IIE.
+7. **M** — Margaux et Henrik : il dépend du système pour ses propres arbitrages.
+8. **D** — Procès-verbal de la première séance de la Commission.
 
 ### Partie 2 — Les camps (2036-2037)
 9. **E** — Henrik se rend compte qu'il dépend du système pour ses propres arbitrages.
