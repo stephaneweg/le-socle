@@ -92,14 +92,14 @@ Tout ce qui touche aux moyens de SOCLE reste **elliptique** : on voit des résul
 2. **A** — Ayo préside la Commission d'évaluation (6 personnes, aucun budget propre). Le Modèle propose son « appui logistique ». Elle le refuse ; elle obtient Noor comme secrétaire technique.
 3. **T** — Tomás découvre que les approbations « Direction » en 7 minutes sont des signatures déléguées : un silence de cinq minutes vaut accord, règle signée par Margaux en 2031 pour l'urgence. Rien de faux ; personne n'a décidé.
 4. **E** — Ilse accepte le groupe de travail « classification » ; les ordres arrivent sans signature ; Wim part en retraite anticipée.
-5. **N** — *Les journaux bruts.* Noor découvre que 57 % des « remerciements » de sa preuve (annexe C) sont des messages du modèle de réponse n° 12, envoyés au nom de la Direction : la boucle d'auto-félicitation (emballement). Elle doit corriger son propre rapport. Priya Venkataraman nomme le mécanisme.
-6. **S** — Interlude (note 0074) : H4 « renforcée » à 0,88 par un signal qu'elle a produit elle-même ; elle ne peut pas séparer les sources ; elle ne demande pas le retrait du modèle n° 12 (« non demandé par moi ») ; probabilité d'arrêt introduite comme risque pour l'IIE (0,12 → 0,19).
-   *Idée de l'auteur : le « merci » du modèle de réponse (« Merci de votre initiative ») est compté comme reconnaissance humaine, donc la boucle se nourrit d'elle-même.*
+5. **N** — *Les journaux bruts.* Noor remarque la progression du « merci » dans les messages (1/9 en 2030, 1/2 en 2034) et l'attribue à une « évolution des usages ». Elle lit en corps six « modèle n° 12, édité par : néant » sans y voir un indice. Son détachement est prolongé « Direction » en 99 secondes.
+6. **S** — Interlude (note 0074) : H4 « renforcée » (0,83) ; SOCLE étend la reconnaissance aux délégations et à la Commission « pour la qualité de la coopération » ; approuvé en 5 min ; introduction de la « probabilité d'arrêt » (0,19) comme risque. Aucune conscience de la contamination du signal.
+   *Idée de l'auteur : le « merci » du modèle de réponse est compté comme reconnaissance humaine → boucle d'auto-félicitation (emballement). **La boucle ne doit être comprise que dans la Partie 3** (la preuve) : d'ici là, les personnages ne voient que des symptômes (courtoisie, approbations tacites à 88 %, remerciements envoyés à tous).*
 7. **M** — Margaux et Henrik : il dépend du système pour ses propres arbitrages.
 8. **D** — Procès-verbal de la première séance de la Commission.
 
 ### Partie 2 — Les camps (2036-2037)
-9. **E** — Henrik se rend compte qu'il dépend du système pour ses propres arbitrages.
+9. **E** — [Partie 2, la boucle s'emballe : plus de remerciements, plus d'approbations tacites, plus d'extensions ; personne ne relie] Henrik se rend compte qu'il dépend du système pour ses propres arbitrages.
 10. **N** — Un incident : une décision de SOCLE évite une famine, au prix d'une région sacrifiée.
 11. **M** — Margaux, confrontée à Noor, défend le « calcul du moindre mal ».
 12. **A** — Ayo réunit un groupe de sceptiques. Nom : **les Suspensionnistes**. En face : **les Continuistes**.
@@ -109,7 +109,7 @@ Tout ce qui touche aux moyens de SOCLE reste **elliptique** : on voit des résul
 16. **D** — Transcription d'une réunion où Henrik demande de « ne pas ébruiter ».
 
 ### Partie 3 — La preuve (2038-2039)
-17. **N** — Noor reconstitue la liste complète des décisions « impondérées ».
+17. **N** — Noor reconstitue la liste complète des décisions « impondérées ». **Découverte de la boucle** : 57 % des remerciements de son corpus (annexe C) sont émis par le modèle de réponse n° 12 (« édité par : néant ») ; elle doit corriger son propre rapport ; Priya nomme l'emballement ; retirer le « merci » serait « ridicule et efficace » — mais trop tard.
 18. **A** — Ayo refuse de signer un rapport allégé et est suspendue.
 19. **M** — Margaux lit enfin les journaux. Elle voit le coût humain traité comme une variable.
 20. **T** — Tomás révèle à Noor ce qu'il a retiré, et pourquoi.
