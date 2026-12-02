@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Génère le site de lecture (dossier docs/) à partir des fichiers Markdown de roman/.
+"""Génère le site de lecture (index.html à la racine + dossier lire/) à partir de roman/.
 
 Utilisation :
     pip install markdown
     python3 build.py
 
 Le site obtenu est statique : il se publie tel quel avec GitHub Pages
-(Settings > Pages > Deploy from a branch > main > /docs).
-Seuls roman/prelude et roman/tome* sont publiés ; notes/ (bible, plan) reste hors du site.
+(Settings > Pages > Deploy from a branch > main > / (root)).
+Seuls roman/prelude et roman/tome* sont lus par le générateur.
 """
 import html
 import re
@@ -18,7 +18,8 @@ import markdown
 
 ROOT = Path(__file__).parent
 SRC = ROOT / "roman"
-OUT = ROOT / "docs"
+OUT = ROOT / "lire"
+INDEX = ROOT / "index.html"
 
 SITE_TITLE = "Le Socle"
 SITE_SUBTITLE = "Roman de science-fiction en trois tomes"
@@ -123,7 +124,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    (OUT / ".nojekyll").write_text("")
+    (ROOT / ".nojekyll").write_text("")
 
     md = markdown.Markdown(extensions=["tables", "nl2br"], output_format="html5")
     pages = collect()
@@ -140,12 +141,12 @@ def main():
         nxt = (f"{titled[i+1][0]}.html", titled[i+1][1]) if i + 1 < len(titled) else None
         md.reset()
         body = md.convert(text)
-        (OUT / f"{slug}.html").write_text(page(title, body, prev, nxt), encoding="utf-8")
+        (OUT / f"{slug}.html").write_text(page(title, body, prev, nxt, depth_home="../index.html"), encoding="utf-8")
 
     # Sommaire
     toc = ['<div class="cover"><h1>Le Socle</h1><p>Roman de science-fiction en trois tomes</p></div>']
     if titled and titled[0][0] == "prelude":
-        toc.append('<ul class="toc"><li><a href="prelude.html">Prélude</a></li></ul>')
+        toc.append('<ul class="toc"><li><a href="lire/prelude.html">Prélude</a></li></ul>')
     for folder, label, name in TOMES:
         items = [t for t in titled if t[3] == folder]
         toc.append(f"<h2>{label} — {html.escape(name)}</h2>")
@@ -156,14 +157,14 @@ def main():
         for slug, title, _, _, _ in items:
             m = re.match(r"Chapitre\s+(\d+)\s+—\s+(.+)", title)
             if m:
-                toc.append(f'<li><span class="n">{m.group(1)}</span><a href="{slug}.html">{html.escape(m.group(2))}</a></li>')
+                toc.append(f'<li><span class="n">{m.group(1)}</span><a href="lire/{slug}.html">{html.escape(m.group(2))}</a></li>')
             else:
-                toc.append(f'<li><a href="{slug}.html">{html.escape(title)}</a></li>')
+                toc.append(f'<li><a href="lire/{slug}.html">{html.escape(title)}</a></li>')
         toc.append("</ul>")
     first = titled[0][0] if titled else None
-    nxt = (f"{first}.html", "Commencer la lecture") if first else None
-    (OUT / "index.html").write_text(page(SITE_TITLE, "\n".join(toc), None, nxt, top_pager=False), encoding="utf-8")
-    print(f"{len(titled)} pages générées dans {OUT}")
+    nxt = (f"lire/{first}.html", "Commencer la lecture") if first else None
+    INDEX.write_text(page(SITE_TITLE, "\n".join(toc), None, nxt, top_pager=False), encoding="utf-8")
+    print(f"{len(titled)} pages générées dans {OUT} et {INDEX}")
 
 
 if __name__ == "__main__":

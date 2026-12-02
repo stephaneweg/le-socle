@@ -8,8 +8,8 @@ Une commission intergouvernementale développe une IA chargée de préserver la 
 
 - `roman/prelude/` : le prélude
 - `roman/tome1/` : chapitres du tome I (un fichier Markdown par chapitre)
-- `notes/` : bible et plan de travail (**contiennent des révélations sur l'intrigue**, non publiés sur le site)
-- `docs/` : site de lecture généré (HTML statique)
+- `notes/` : bible et plan de travail (**contiennent des révélations sur l'intrigue** ; le dépôt étant public, ils sont lisibles, mais ils ne figurent pas dans le site)
+- `index.html` et `lire/` : site de lecture généré (HTML statique), servi par GitHub Pages
 - `build.py` : générateur du site
 
 ## Régénérer le site
@@ -19,14 +19,10 @@ pip install markdown
 python3 build.py
 ```
 
-Le script lit `roman/` et réécrit entièrement `docs/`.
+Le script lit `roman/` et réécrit `index.html` et le dossier `lire/`.
 
 ## Publier avec GitHub Pages
 
-1. Dépôt > **Settings** > **Pages**.
-2. *Source* : **Deploy from a branch**.
-3. *Branch* : `main`, dossier `/docs`, puis **Save**.
+Réglage actuel : **Settings > Pages > Deploy from a branch**, branche `main`, dossier `/ (root)`.
 
-L'adresse sera de la forme `https://<utilisateur>.github.io/le-socle/`.
-
-> Un site GitHub Pages est public, même si le dépôt est privé. Selon votre offre GitHub, Pages sur dépôt privé peut exiger un compte payant ; sinon, rendez d'abord le dépôt public.
+L'adresse est de la forme `https://<utilisateur>.github.io/le-socle/`.
