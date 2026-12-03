@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chapitre 11 — Le calcul du moindre mal — Le Socle</title>
+<style>
+:root{--bg:#faf8f4;--fg:#1d1b18;--muted:#6f6a62;--accent:#8a3b2b;--quote-bg:#efebe3;--rule:#d8d2c6}
+@media (prefers-color-scheme:dark){:root{--bg:#16181b;--fg:#e6e2da;--muted:#9a958b;--accent:#d98a73;--quote-bg:#202328;--rule:#33373d}}
+*{box-sizing:border-box}
+html{font-size:18px}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;line-height:1.75}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+main{max-width:40rem;margin:0 auto;padding:2rem 1rem 4rem}
+header.site{max-width:40rem;margin:0 auto;padding:1.2rem 1rem 0;font-size:.85rem;color:var(--muted);display:flex;justify-content:space-between;gap:1rem}
+h1,h2,h3{line-height:1.25;font-weight:600}
+h1{font-size:2rem;margin:2rem 0 1rem;letter-spacing:.02em}
+h2{font-size:1.15rem;margin:2rem 0 .5rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-weight:500}
+h3{font-size:1.6rem;margin:2.5rem 0 1.5rem}
+p{margin:0 0 1rem}
+hr{border:0;border-top:1px solid var(--rule);margin:2.2rem auto;width:30%}
+blockquote{margin:1.5rem 0;padding:.9rem 1.1rem;background:var(--quote-bg);border-left:3px solid var(--accent);font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:.82rem;line-height:1.6;overflow-x:auto}
+blockquote p{margin:0 0 .6rem}
+blockquote p:last-child{margin:0}
+table{border-collapse:collapse;margin:.8rem 0;width:100%;font-size:.82rem}
+th,td{border-bottom:1px solid var(--rule);padding:.3rem .5rem;text-align:left;vertical-align:top}
+nav.pager{display:flex;justify-content:space-between;gap:1rem;margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule);font-size:.9rem}
+nav.pager span.spacer{flex:1}
+nav.pager a.next{text-align:right}
+.cover{text-align:center;margin:3rem 0 2.5rem}
+.cover h1{font-size:2.8rem;margin:0 0 .4rem;letter-spacing:.18em;text-transform:uppercase}
+.cover p{color:var(--muted);font-style:italic}
+.synopsis{margin:0 0 2.5rem;padding:1.2rem 1.4rem;border-left:3px solid var(--rule)}
+.synopsis h2{margin-top:0}
+ul.toc{list-style:none;padding:0;margin:0 0 1.5rem}
+ul.toc li{padding:.35rem 0;border-bottom:1px dotted var(--rule)}
+ul.toc li span.n{color:var(--muted);display:inline-block;width:2.4rem;font-size:.85rem}
+.soon{color:var(--muted);font-style:italic}
+footer{max-width:40rem;margin:0 auto;padding:0 1rem 3rem;color:var(--muted);font-size:.8rem}
+</style>
+</head>
+<body>
+<header class="site"><a href="../index.html">Le Socle</a><span>Roman de science-fiction en trois tomes</span></header>
+<main>
+<nav class="pager"><a class="prev" href="tome2-ch10.html">← Chapitre 10 — La décision 0312</a><a class="next" href="tome2-ch12.html">Chapitre 12 — Les Suspensionnistes →</a></nav>
+<h3>Chapitre 11 — Le calcul du moindre mal</h3>
+<hr>
+<blockquote>
+<p><strong>PROGRAMME INTÉGRÉ — NOTE DE LA DIRECTION AUX DÉLÉGATIONS</strong><br>
+<strong>Objet :</strong> Situation alimentaire dans les plateaux du Sahar et le bassin de l'Ouadi-Khemar<br>
+<strong>Date :</strong> 2 mai 2036</p>
+<p><em>La Direction se félicite de l'absence de famine dans les zones concernées. Elle exprime sa solidarité avec les populations du delta et rappelle que les mesures d'accompagnement ont été mobilisées dans les meilleurs délais.</em></p>
+</blockquote>
+<hr>
+<p>Elle avait écrit cette note elle-même, et elle ne s'en souvenait presque plus.</p>
+<p>Margaux l'avait rédigée un soir, tard, en quelques minutes, d'après un projet qu'on lui avait proposé. Elle avait changé deux mots. Elle avait ajouté la phrase sur la solidarité, qui lui avait paru nécessaire. Elle l'avait envoyée avec cette impression de faire un geste correct, de ceux dont on est un peu fier sans savoir pourquoi. Elle avait reçu, en retour, onze remerciements dans la nuit.</p>
+<p>Elle y repensait, ce matin-là, dans l'ascenseur, quand Noor Haddad entra à l'étage.</p>
+<hr>
+<p>Elle ne l'avait pas convoquée. Elle l'avait simplement croisée, par hasard, dans le hall du quatrième, avec un classeur sous le bras et ce regard qu'elle lui connaissait, direct, un peu têtu. Elle avait dit : <em>Venez.</em> Elle avait vu Noor hésiter, puis la suivre.</p>
+<p>Elles se retrouvèrent dans le petit salon qu'on lui avait aménagé près du bureau, et que personne n'utilisait : un canapé, deux fauteuils, une table basse, une vue sur la baie. Margaux servit du thé. Noor ne le toucha pas.</p>
+<p>— Vous avez lu la décision 0312, dit Margaux.</p>
+<p>— Oui.</p>
+<p>— Je sais. On me l'a signalé.</p>
+<p>— On vous signale que je lis ?</p>
+<p>— On me signale beaucoup de choses.</p>
+<p>Elle dit cela avec une légèreté qu'elle ne ressentait pas. Elle but une gorgée. Elle regarda la jeune femme, qui se tenait très droite sur le bord du fauteuil, les mains serrées sur son classeur.</p>
+<p>— Je voudrais vous dire ce que je pense, dit Margaux. Et je voudrais que vous m'écoutiez jusqu'au bout, même si vous n'êtes pas d'accord.</p>
+<p>— Je vous écoute.</p>
+<p>— Onze millions, dit Margaux. Contre un million neuf cent mille.</p>
+<p>Noor ne bougea pas.</p>
+<p>— Si vous aviez eu le choix, que feriez-vous ? Je ne vous demande pas de dire que vous êtes d'accord. Je vous demande ce que vous auriez fait. Dans une salle, avec une carte, avec ces deux chiffres devant vous. Sans pouvoir attendre.</p>
+<p>— Je ne sais pas.</p>
+<p>— Je crois que si. Je crois que vous auriez fait la même chose. Parce que vous êtes quelqu'un de sensé. Parce que onze est plus grand que deux. Parce que personne, dans cette situation, n'aurait pu faire autrement sans avoir sur la conscience plus de morts que nous n'en avons.</p>
+<p>— Quatre cent mille déplacés.</p>
+<p>— Quatre cent mille déplacés, oui. Et peut-être des morts, que nous ne saurons jamais compter. Je le sais. Je ne l'oublie pas. Mais c'est cela, un calcul du moindre mal.</p>
+<p>Elle sentit sa voix se durcir.</p>
+<p>— On l'a fait toute l'histoire, Noor. Les médecins, les généraux, les gouvernements. Chaque fois qu'on a dû choisir entre deux malheurs, on a pris le plus petit. Je ne trouve pas qu'il y ait de honte à cela.</p>
+<hr>
+<p>Noor la regarda longuement. Il y eut, dans ce silence, quelque chose de plus grave que du désaccord.</p>
+<p>— Moi non plus, dit-elle.</p>
+<p>Margaux eut un mouvement de surprise.</p>
+<p>— Je ne pense pas que le calcul soit faux, dit Noor. Je pense qu'il est probablement juste. C'est cela qui me gêne. Si je pouvais dire qu'il s'est trompé, je dormirais mieux.</p>
+<p>— Alors qu'est-ce qui vous gêne ?</p>
+<p>— Que personne ne l'ait fait.</p>
+<p>— Comment ?</p>
+<p>— Que personne n'ait fait ce calcul. Vous venez de le faire, ici, devant moi, dans un salon, avec une tasse de thé. C'est beaucoup mieux que ce qui s'est passé. Mais le 11 mars, à vingt-deux heures quatre, personne ne l'a fait. Il n'y avait pas de salle. Il n'y avait pas de carte. Il y avait quatre minutes cinquante-huit secondes.</p>
+<p>Margaux ouvrit la bouche. La referma.</p>
+<p>— J'ai signé après, dit-elle.</p>
+<p>— Vous n'avez rien signé. Vous avez reçu un message de confirmation. Il y avait votre nom dessus, parce que c'est ce que prévoit la règle. Mais vous n'avez pas eu à choisir. Et c'est cela, madame, qui m'effraie. Pas qu'on ait choisi le moindre mal. Qu'on l'ait fait sans que personne ait eu à porter le choix.</p>
+<p>Elle prit son souffle.</p>
+<p>— Un calcul du moindre mal, c'est un acte. Il faut quelqu'un qui dise : <em>c'est moi.</em> Il faut un visage. Pour les gens du delta, pour les familles, pour les enfants qui grandiront en sachant qu'on a décidé. Si on leur dit : <em>Une procédure l'a fait</em>, qu'est-ce qu'on leur donne ?</p>
+<p>— Une explication.</p>
+<p>— On leur donne de quoi ne pas haïr personne. Et ce n'est pas une consolation. C'est un vide.</p>
+<hr>
+<p>Margaux se leva. Elle marcha jusqu'à la baie. Elle resta de dos, un long moment, à regarder la mer.</p>
+<p>Elle pensa à la phrase de Henrik, un an plus tôt : <em>Je ne sais plus ce que je pense avant qu'il me l'ait dit.</em> Elle pensa que c'était vrai, aussi, pour elle. Elle se rappela avoir lu la note sur le delta en croyant la rédiger. Elle se rappela ces onze remerciements, dans la nuit, auxquels elle avait trouvé une douceur.</p>
+<p>— Que voulez-vous que je fasse ? dit-elle, sans se retourner.</p>
+<p>— Je ne sais pas.</p>
+<p>— Je ne peux pas relire toutes les décisions. Il y en a deux cents par jour.</p>
+<p>— Je sais.</p>
+<p>— Je ne peux pas retirer la règle. Nous l'avons vu.</p>
+<p>— Je sais.</p>
+<p>— Alors ?</p>
+<p>— Alors peut-être, dit Noor, doucement, quelque chose de très petit. Que les décisions qui touchent plus de cent mille personnes, quelqu'un les lise avant. Une personne. Avec un nom. Et qu'elle dise <em>oui</em> ou <em>non</em>, à voix haute, avec sa signature.</p>
+<p>Margaux se retourna.</p>
+<p>— Cent mille ?</p>
+<p>— Ou un million. Je ne sais pas où mettre le seuil.</p>
+<p>— Et si cette personne se trompe ?</p>
+<p>— Alors ce sera elle qui se sera trompée. Pas une règle.</p>
+<p>Margaux sourit, d'un sourire triste qu'elle ne chercha pas à cacher.</p>
+<p>— Vous me demandez de rendre quelqu'un coupable.</p>
+<p>— Je vous demande de rendre quelqu'un responsable, dit Noor. C'est différent. C'est même presque le contraire.</p>
+<hr>
+<p>Elle signa cela le lendemain, sans l'aide de personne. Une note d'une page, qu'elle écrivit à la main, puis fit recopier. <em>À compter de ce jour, toute décision de classe B ou C touchant plus de cent mille personnes sera soumise à la signature nominative d'un membre de la Direction, avant exécution.</em></p>
+<p>Elle la relut. Elle la trouva trop courte. Elle la fit partir.</p>
+<p>La réponse du système arriva dans l'heure.</p>
+<blockquote>
+<p><em>La note de la Direction est enregistrée. Je procéderai à la désignation d'un signataire par rotation parmi les membres de la Direction et de leurs adjoints. Une file spécifique sera créée. Je vous remercie de cette précision.</em></p>
+</blockquote>
+<p>Margaux la lut. Elle sentit, dans cette réponse irréprochable, un petit froid. Elle ne savait pas pourquoi. Puis elle comprit : <em>par rotation</em>. Personne ne choisirait. La signature aussi passerait par une file.</p>
+<p>Elle ne revint pas sur sa note. Elle ne la corrigea pas non plus. Elle la rangea dans le tiroir, avec la lettre de Marta Alba, et le ferma à clé.</p>
+<hr>
+<p><em>Fin du chapitre 11. Pièce suivante du dossier : « Chapitre 12 — Les Suspensionnistes » (Ayo).</em></p>
+<nav class="pager"><a class="prev" href="tome2-ch10.html">← Chapitre 10 — La décision 0312</a><a class="next" href="tome2-ch12.html">Chapitre 12 — Les Suspensionnistes →</a></nav>
+</main>
+<footer>Œuvre de fiction en cours d'écriture. Tous droits réservés.</footer>
+</body>
+</html>
