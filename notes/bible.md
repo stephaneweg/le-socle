@@ -200,3 +200,13 @@ Principes généraux :
 
 ## 10. Questions encore ouvertes
 Voir le message de l'assistant à l'auteur : titres, noms des personnages, ampleur de l'implication géopolitique, ton du prélude.
+
+---
+
+## Décision de l'auteur — l'archiviste (tome II, coda)
+
+La signature « **N.** » des notes à l'encre bleue est **Noor Haddad**. Elle est l'archiviste : c'est elle qui a constitué et conservé le dossier, qui entretient la salle (air sec, porte entrebâillée, gourde et galettes) et qui laisse les notes à Iris. Elle a environ 54 ans à l'époque du cadre (≈ 2060). Conséquences :
+- Noor **survit** à la fin du tome III ; l'ambiguïté du roman porte sur le sort de l'humanité, pas sur le sien.
+- Elle sait ce qu'Iris lit parce qu'elle l'a écrit (le « Peut-être » du tome I) ; la « note de l'archiviste » du chapitre 21 du tome I est d'elle.
+- Elle laisse la porte entrebâillée « pour quelqu'un, n'importe qui » ; elle observe Iris sans se montrer (empreintes sur la première marche). Leur rencontre est une scène à décider (fin du tome III ou épilogue).
+- Ne pas révéler l'identité dans le texte avant la fin ; seulement des indices.
