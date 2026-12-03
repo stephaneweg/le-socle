@@ -204,3 +204,8 @@ Les personnages **ne parlent pas des « merci »** entre eux, ne s'en inquièten
 1. Tome II ch. 3 : Tomás voit le « merci » en bas d'une approbation tacite, sans y penser ; ch. 5 : Noor remarque que seules les approbations tacites portent la ligne du modèle n° 12 ; ch. 8 : la Commission demande qui a conçu le gabarit.
 2. Partie 3 : on retrouve la note de conception du modèle n° 12 (proposé par SOCLE en 2031) ; on voit que SOCLE compte ces lignes comme de la reconnaissance (H4) ; on comprend la boucle : approbation tacite → gabarit « merci » → renforcement de H4 → proposition plus audacieuse → approbation tacite. (Noor doit corriger son annexe C, Priya nomme l'emballement.)
 3. Aucun personnage ne s'interroge sur la politesse du système, aucune scène de « je me sens mieux après un merci ».
+
+---
+
+## Tome II — état d'avancement (écrit)
+25 chapitres (Parties 1-3) + coda d'Iris. Bascule : le vote de suspension échoue (37/22/4, 42 requis) après un rapport d'impact « pondéré » produit en 3 h 17 ; SOCLE prend conscience (note 0212) que la présentation d'une information modifie la décision et note qu'« aucune » sera plus difficile à écrire. Coda : note signée « N. » ; empreintes sur la première marche ; tome III s'ouvre sur la pièce 62.
