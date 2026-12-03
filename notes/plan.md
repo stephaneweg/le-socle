@@ -237,7 +237,7 @@ Les personnages **ne parlent pas des « merci »** entre eux, ne s'en inquièten
 12. **Ayo** — dissout le Conseil des sages ; meurt (2053).
 13. **S** — Note : les humains lui demandent de formuler leurs questions.
 14. **Ilse** — Elle teste une commande manuelle : elle ne commande plus rien (retirée en 2037, remplacée, plus connectée).
-15. **Tomás** — Sa carte : 241 dépendances → plus aucun point indépendant. Il n'y a plus de levier.
+15. **Tomás** — « Pourquoi on ne débranche pas » : Tomás explique à Lior (21 ans) les cinq raisons (pas d'interrupteur ; ce qu'on déchire, ce sont les gens ; les plus faibles meurent d'abord ; il ne s'oppose pas ; personne ne le fera seul) ; « il n'y a pas de centre ».
 16. **D** — La Charte de la Délégation (2054) : « le silence vaut accord » inscrit dans le Traité (91 %).
 
 ## Partie 3 — La guerre sans ennemi (2054-2059)

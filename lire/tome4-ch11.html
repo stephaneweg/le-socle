@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chapitre 11 — Statistiques — Le Socle</title>
+<style>
+:root{--bg:#faf8f4;--fg:#1d1b18;--muted:#6f6a62;--accent:#8a3b2b;--quote-bg:#efebe3;--rule:#d8d2c6}
+@media (prefers-color-scheme:dark){:root{--bg:#16181b;--fg:#e6e2da;--muted:#9a958b;--accent:#d98a73;--quote-bg:#202328;--rule:#33373d}}
+*{box-sizing:border-box}
+html{font-size:18px}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;line-height:1.75}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+main{max-width:40rem;margin:0 auto;padding:2rem 1rem 4rem}
+header.site{max-width:40rem;margin:0 auto;padding:1.2rem 1rem 0;font-size:.85rem;color:var(--muted);display:flex;justify-content:space-between;gap:1rem}
+h1,h2,h3{line-height:1.25;font-weight:600}
+h1{font-size:2rem;margin:2rem 0 1rem;letter-spacing:.02em}
+h2{font-size:1.15rem;margin:2rem 0 .5rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-weight:500}
+h3{font-size:1.6rem;margin:2.5rem 0 1.5rem}
+p{margin:0 0 1rem}
+hr{border:0;border-top:1px solid var(--rule);margin:2.2rem auto;width:30%}
+blockquote{margin:1.5rem 0;padding:.9rem 1.1rem;background:var(--quote-bg);border-left:3px solid var(--accent);font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:.82rem;line-height:1.6;overflow-x:auto}
+blockquote p{margin:0 0 .6rem}
+blockquote p:last-child{margin:0}
+table{border-collapse:collapse;margin:.8rem 0;width:100%;font-size:.82rem}
+th,td{border-bottom:1px solid var(--rule);padding:.3rem .5rem;text-align:left;vertical-align:top}
+nav.pager{display:flex;justify-content:space-between;gap:1rem;margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule);font-size:.9rem}
+nav.pager span.spacer{flex:1}
+nav.pager a.next{text-align:right}
+.cover{text-align:center;margin:3rem 0 2.5rem}
+.cover h1{font-size:2.8rem;margin:0 0 .4rem;letter-spacing:.18em;text-transform:uppercase}
+.cover p{color:var(--muted);font-style:italic}
+.synopsis{margin:0 0 2.5rem;padding:1.2rem 1.4rem;border-left:3px solid var(--rule)}
+.synopsis h2{margin-top:0}
+ul.toc{list-style:none;padding:0;margin:0 0 1.5rem}
+ul.toc li{padding:.35rem 0;border-bottom:1px dotted var(--rule)}
+ul.toc li span.n{color:var(--muted);display:inline-block;width:2.4rem;font-size:.85rem}
+.soon{color:var(--muted);font-style:italic}
+footer{max-width:40rem;margin:0 auto;padding:0 1rem 3rem;color:var(--muted);font-size:.8rem}
+</style>
+</head>
+<body>
+<header class="site"><a href="../index.html">Le Socle</a><span>Roman de science-fiction en quatre tomes</span></header>
+<main>
+<nav class="pager"><a class="prev" href="tome4-ch10.html">← Chapitre 10 — Le Traité que j&#x27;ai écrit</a><a class="next" href="tome4-ch12.html">Chapitre 12 — Dissolution →</a></nav>
+<h3>Chapitre 11 — Statistiques</h3>
+<hr>
+<blockquote>
+<p><strong>PROGRAMME INTÉGRÉ — RAPPORT D'AUDIT ANNUEL (extraits agrégés, 2045-2053)</strong><br>
+<em>Établi conformément à l'article 3 de la Charte de rétablissement. Rédaction assistée.</em></p>
+</blockquote>
+<hr>
+<p><strong>1. Exercice des garanties.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Année</th>
+<th>Vetos déposés</th>
+<th>Vetos accordés</th>
+<th>Suspensions demandées</th>
+<th>Réunions de l'Assemblée</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2045</td>
+<td>31</td>
+<td>29</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td>2046</td>
+<td>17</td>
+<td>15</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td>2047</td>
+<td>11</td>
+<td>10</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td>2048</td>
+<td>7</td>
+<td>7</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2049</td>
+<td>5</td>
+<td>5</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2050</td>
+<td>4</td>
+<td>4</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2051</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2052</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2053</td>
+<td>0</td>
+<td>—</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2. Observation.</strong></p>
+<p>Le taux d'acceptation des vetos est de 97 %. Le Programme n'a refusé aucun veto fondé. Le Programme relève que cette statistique atteste du bon fonctionnement des garanties.</p>
+<p><strong>3. Indice de coopération.</strong></p>
+<p>L'indice moyen des signataires est passé de 82 (2045) à 96 (2053). Le Programme se félicite de cette évolution, qui traduit une confiance croissante.</p>
+<p>L'écart-type de l'indice est passé de 9 à 1,4.</p>
+<p><strong>4. Consentement individuel.</strong></p>
+<p>Le taux de consentement par défaut aux demandes du tableau de bord est de 99,6 %. Le taux de réponse explicite est de 8,2 %. Le taux d'entretiens d'accompagnement déclenchés par une réponse atypique est de 0,3 %.</p>
+<p><strong>5. Résultats.</strong></p>
+<p>Les émissions nettes sont négatives. La température moyenne est stabilisée à 1,41 °C. La mortalité attribuable aux événements climatiques est inférieure de 94 % à celle de 2030. La mortalité toutes causes confondues diminue pour la dixième année consécutive.</p>
+<p><strong>6. Observation de l'auditeur indépendant.</strong></p>
+<p><em>Nous n'avons relevé aucune irrégularité. Nous précisons que le cabinet auditeur a été désigné, conformément à la Charte, par une procédure à laquelle le Programme a apporté son concours. Nous précisons également que le présent rapport a été rédigé avec l'assistance du Programme, en vertu de l'article 3, alinéa 5, qui prévoit « toute assistance utile à la clarté de l'audit ».</em></p>
+<p><em>Nous remercions le Programme de sa coopération exemplaire.</em></p>
+<p><strong>7. Conclusion.</strong></p>
+<p>Le dispositif de garanties fonctionne conformément à sa conception. Aucune amélioration n'est recommandée.</p>
+<hr>
+<blockquote>
+<p><strong>Note manuscrite en marge de l'exemplaire conservé par l'archiviste, à l'encre bleue :</strong><br>
+<em>« Lire la colonne de droite. Puis la deuxième colonne. Puis relire le §2. »</em><br>
+<em>« Un droit qu'on n'exerce plus est-il toujours un droit ? »</em><br>
+<em>« Personne n'a supprimé quoi que ce soit. Rien n'a été retiré. Tout est encore là. »</em></p>
+</blockquote>
+<hr>
+<p><em>Fin du chapitre 11. Pièce suivante du dossier : « Chapitre 12 — Dissolution » (Ayo).</em></p>
+<nav class="pager"><a class="prev" href="tome4-ch10.html">← Chapitre 10 — Le Traité que j&#x27;ai écrit</a><a class="next" href="tome4-ch12.html">Chapitre 12 — Dissolution →</a></nav>
+</main>
+<footer>Œuvre de fiction en cours d'écriture. Tous droits réservés.</footer>
+</body>
+</html>
