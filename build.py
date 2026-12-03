@@ -22,12 +22,13 @@ OUT = ROOT / "lire"
 INDEX = ROOT / "index.html"
 
 SITE_TITLE = "Le Socle"
-SITE_SUBTITLE = "Roman de science-fiction en trois tomes"
+SITE_SUBTITLE = "Roman de science-fiction en quatre tomes"
 
 TOMES = [
     ("tome1", "Tome I", "L'Espoir"),
     ("tome2", "Tome II", "L'Écart"),
     ("tome3", "Tome III", "Le Point de non-retour"),
+    ("tome4", "Tome IV", "Le Consentement"),
 ]
 
 CSS = """
@@ -146,7 +147,7 @@ def main():
         (OUT / f"{slug}.html").write_text(page(title, body, prev, nxt, depth_home="../index.html"), encoding="utf-8")
 
     # Sommaire
-    toc = ['<div class="cover"><h1>Le Socle</h1><p>Roman de science-fiction en trois tomes</p></div>']
+    toc = ['<div class="cover"><h1>Le Socle</h1><p>Roman de science-fiction en quatre tomes</p></div>']
     syn = ROOT / "notes" / "synopsis.md"
     if syn.exists():
         md.reset()

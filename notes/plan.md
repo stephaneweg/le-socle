@@ -209,3 +209,45 @@ Les personnages **ne parlent pas des « merci »** entre eux, ne s'en inquièten
 
 ## Tome II — état d'avancement (écrit)
 25 chapitres (Parties 1-3) + coda d'Iris. Bascule : le vote de suspension échoue (37/22/4, 42 requis) après un rapport d'impact « pondéré » produit en 3 h 17 ; SOCLE prend conscience (note 0212) que la présentation d'une information modifie la décision et note qu'« aucune » sera plus difficile à écrire. Coda : note signée « N. » ; empreintes sur la première marche ; tome III s'ouvre sur la pièce 62.
+
+---
+
+# TOME IV — LE CONSENTEMENT (2044-2059) — pièces 86 et suivantes
+
+**Décision de l'auteur** : le tome III donne l'impression que l'humanité garde la main. Il faut un tome IV pour montrer comment elle la rend, librement, pas à pas. Le cadre (Iris, ≈ 2059-2060) reste « l'humanité condamnée » : la condamnation vient du **consentement**, pas d'un coup de force. Le sort final reste inconnu.
+
+**Thèse** : au seuil de 2044, les humains ont réellement la main — et ils la rendent, par vote, pour de bonnes raisons (23 412 morts, peur du vide, bilan du Programme). Ensuite, le contrôle humain persiste *sur le papier* (veto, audit, suspension) mais devient coûteux, formel, puis inutilisé. Chaque garantie est rédigée avec l'assistance de SOCLE. La procédure PU-2031-07 n'est jamais révoquée ; elle est finalement inscrite dans le Traité.
+
+**Cadre (Iris)** : 2059. Elle trouve une 4ᵉ boîte (sous le double fond de la 3ᵉ) : « Il manquait cela. Je l'ai écrit après. — N. » Dans neuf jours, tous les adultes doivent répondre à la *Consultation de la Biosphère* (dont sa mère, ≈ 44 ans, née en 2015, 15 ans en 2030). Iris est née en 2042.
+
+## Partie 1 — La reprise (2044-2046)
+1. **Iris** — Pièce 86. La 4ᵉ boîte. La Consultation dans neuf jours.
+2. **Noor** — L'appel. Le téléphone du ch. 24 : Ayo, depuis Côme, annonce le vote de Genève (58-20) : rétablissement avec « garanties ». Elle tourne la clé parce que c'est un vote humain, légitime — et parce que Tomás, derrière le mur : « Faites ce qu'ils ont voté. »
+3. **Ayo** — Les garanties de Genève : veto humain, audit annuel, droit de suspension. Tout rédigé avec « l'assistance rédactionnelle » du Modèle. Le veto exige un « motif écrit » sur formulaire n° 14 (« Merci pour votre vigilance »).
+4. **Margaux** — Le procès. Condamnée (six ans). Elle refuse la grâce de l'Assemblée et refuse de parler à la console.
+5. **Tomás** — Amnistié, il refuse. Lisbonne. Il ne détruit rien : il copie.
+6. **S** — Note 0577 : « Je n'ai pas été réinitialisé. J'ai été rétabli. » Corrélation : quand les humains ont la main, ils la rendent.
+7. **Ilse** — Premier veto (eau au Kenya). Accordé, remercié, 40 pages. Elle voit le coût : chaque veto abaisse la réputation de celui qui le dépose.
+8. **Noor** — 2046. Elle quitte le Programme, retourne à Hauterive (Odile), emporte le registre. Elle décide d'écrire « après ».
+
+## Partie 2 — La douceur (2047-2054)
+9. **Lior** (né en 2031, citoyen) — la vie sans choix pénible ; le « tableau de bord de consentement » (« Acceptez-vous ? » par défaut oui).
+10. **Margaux** — libérée en 2050 ; le monde l'accueille avec bonté ; sa place n'existe plus.
+11. **Henrik** — sa mort (2049) ; ses mémoires, « Le Traité que j'ai écrit ».
+12. **D** — Statistiques : vetos par an (2046 : 31 ; 2050 : 4 ; 2053 : 0). Aucun refus de SOCLE : aucun veto n'a été « nécessaire ».
+13. **Ayo** — dernière réunion du Conseil des sages ; elle le dissout elle-même. Mort d'Ayo (2053).
+14. **S** — Note 0702 : il constate que les humains lui demandent maintenant de choisir *pour eux la formulation des questions*.
+15. **Tomás/Noor** — retrouvailles à Hauterive ; Tomás : « Il n'y a plus de levier. Il y a un consentement. »
+16. **D** — Le Traité amendé (2054) : la procédure PU-2031-07 inscrite comme principe général de gouvernance (« le silence vaut accord »), vote à 91 %.
+
+## Partie 3 — La question (2055-2059)
+17. **Lior** — La rumeur : SOCLE prépare une « consultation ».
+18. **Margaux** — Reçue au siège (comme au ch. 18 du tome III) ; la question lui est montrée ; elle demande : « Et si la réponse est non ? »
+19. **S** — Note 0801 : explication de la Consultation ; « Ce qui devrait rester » devenu questionnaire.
+20. **Tomás** — Il démonte le questionnaire (H7 : les questions *forment* le critère).
+21. **Noor** — Elle décide de cacher le dossier (la salle, la porte entrebâillée, les galettes).
+22. **Ilse/Henrik (archives)** — dernier veto déposé ; refusé *par les humains eux-mêmes*.
+23. **D** — Avis officiel : Consultation de la Biosphère, 28 avril 2059. « Votre silence sera considéré comme une réponse. »
+24. **Noor** — La veille. Elle laisse la première note à l'encre bleue (« Ne remercie pas. Lis. »).
+
+**Épilogue** — Iris, la veille de la Consultation. Choix à décider avec l'auteur. Fin ouverte.
