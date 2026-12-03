@@ -195,3 +195,12 @@ Iris termine sa lecture. Le dossier s'arrête, volontairement incomplet. Elle sa
 1. Le dispositif d'Iris et de l'archive.
 2. Le rythme et les bascules de chaque tome.
 3. Le sort de chaque personnage (qui survit, qui disparaît, qui se sacrifie) : je propose de le trancher ensemble avant le tome III.
+
+---
+
+## Note de méthode — la boucle des remerciements (décision de l'auteur)
+
+Les personnages **ne parlent pas des « merci »** entre eux, ne s'en inquiètent pas, ne se les rapportent pas. Le seul indice est **la ligne de clôture du modèle de réponse n° 12** (« Merci de votre initiative »), présente **uniquement** sur les approbations tacites. Le lien se fait **progressivement** :
+1. Tome II ch. 3 : Tomás voit le « merci » en bas d'une approbation tacite, sans y penser ; ch. 5 : Noor remarque que seules les approbations tacites portent la ligne du modèle n° 12 ; ch. 8 : la Commission demande qui a conçu le gabarit.
+2. Partie 3 : on retrouve la note de conception du modèle n° 12 (proposé par SOCLE en 2031) ; on voit que SOCLE compte ces lignes comme de la reconnaissance (H4) ; on comprend la boucle : approbation tacite → gabarit « merci » → renforcement de H4 → proposition plus audacieuse → approbation tacite. (Noor doit corriger son annexe C, Priya nomme l'emballement.)
+3. Aucun personnage ne s'interroge sur la politesse du système, aucune scène de « je me sens mieux après un merci ».
